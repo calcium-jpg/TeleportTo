@@ -1,0 +1,14 @@
+name: TeleportTo
+version: '1.0'
+main: me.calciumjpg.teleportTo.TeleportTo
+api-version: '1.18'
+commands:
+  TeleportAsk:
+    description: "Ask to teleport to a player"
+    usage: "Usage: /<command> [player]"
+    aliases: [ "tpa" ]
+    permission: "teleportto.ask"
+    permission-message: "You don't have permission to run this command!"
+permissions:
+  teleportto.ask:
+    default: true
